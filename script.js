@@ -14,7 +14,7 @@ window.addEventListener("DOMContentLoaded", () => {
   // =====================
   // TYPING EFFECT
   // =====================
-  const text = ["Masih Gamon", "Math Lover", "Newbie", "Gamer"];
+  const text = ["Loser", "Math Lover", "Newbie", "Gamer"];
 
   let count = 0;
   let index = 0;
